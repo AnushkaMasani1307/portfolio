@@ -1,0 +1,309 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   Reset
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.7;
+
+}
+
+/* ===========================
+   Common
+=========================== */
+
+.container{
+
+    width:90%;
+    max-width:1150px;
+    margin:auto;
+
+}
+
+section{
+
+    padding:80px 0;
+
+}
+
+.section-title{
+
+    text-align:center;
+    font-size:36px;
+    color:#1b2b52;
+    margin-bottom:50px;
+    position:relative;
+
+}
+
+.section-title::after{
+
+    content:"";
+    width:80px;
+    height:4px;
+    background:#4f7cff;
+    display:block;
+    margin:15px auto;
+
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(135deg,#eef4ff,#d9e8ff);
+
+}
+
+.hero{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+    flex-wrap:wrap;
+
+}
+
+.hero-text{
+
+    flex:1;
+
+}
+
+.hero-text h1{
+
+    font-size:55px;
+    color:#222;
+
+}
+
+.hero-text span{
+
+    color:#4f7cff;
+
+}
+
+.hero-text h2{
+
+    margin:20px 0;
+    color:#555;
+    font-weight:500;
+
+}
+
+.hero-text p{
+
+    margin-bottom:35px;
+    color:#666;
+
+}
+
+/* Button */
+
+.btn{
+
+    display:inline-block;
+    background:#4f7cff;
+    color:white;
+    text-decoration:none;
+    padding:14px 35px;
+    border-radius:50px;
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#2959f5;
+    transform:translateY(-3px);
+
+}
+
+/* Profile */
+
+.hero-image{
+
+    flex:1;
+    display:flex;
+    justify-content:center;
+
+}
+
+.hero-image img{
+
+    width:330px;
+    height:330px;
+    border-radius:50%;
+    object-fit:cover;
+    border:10px solid white;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+}
+
+/* ===========================
+   ABOUT
+=========================== */
+
+.about-text{
+
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    font-size:18px;
+    color:#555;
+
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* ===========================
+   Skills
+=========================== */
+
+.skills-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:25px;
+
+}
+
+.skill-card{
+
+    background:white;
+    padding:25px;
+    text-align:center;
+    font-weight:600;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+
+}
+
+.skill-card:hover{
+
+    background:#4f7cff;
+    color:white;
+    transform:translateY(-8px);
+
+}
+
+/* ===========================
+   Contact
+=========================== */
+
+.contact-box{
+
+    background:white;
+    max-width:650px;
+    margin:auto;
+    padding:40px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.contact-box p{
+
+    color:#666;
+    margin-top:20px;
+
+}
+
+.contact-box h3{
+
+    color:#1b2b52;
+
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+
+    background:#1b2b52;
+    color:white;
+    text-align:center;
+    padding:25px;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+.hero{
+
+    flex-direction:column-reverse;
+    text-align:center;
+
+}
+
+.hero-text h1{
+
+    font-size:42px;
+
+}
+
+.hero-image img{
+
+    width:250px;
+    height:250px;
+
+}
+
+.section-title{
+
+    font-size:30px;
+
+}
+
+}
